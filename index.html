@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>kitap — Kitab dünyası</title>
+<style>
+:root{--bg:#090909;--panel:#151515;--gold:#d6ad55;--muted:#b7b0a2;--line:#302719}
+*{box-sizing:border-box} body{margin:0;background:var(--bg);color:#f7f2e8;font-family:Georgia,'Times New Roman',serif}
+header{display:flex;justify-content:space-between;align-items:center;padding:22px max(6vw,22px);border-bottom:1px solid var(--line);position:sticky;top:0;background:#090909ed;backdrop-filter:blur(10px)}
+.logo{font-size:30px;font-weight:bold;color:var(--gold);letter-spacing:2px} nav a{color:#e8dfcf;text-decoration:none;margin-left:22px;font:14px Arial,sans-serif}
+.hero{padding:80px 8vw 70px;background:radial-gradient(ellipse at 75% 25%,#4a3518 0,#17120b 28%,#090909 68%);min-height:390px}
+.eyebrow{color:var(--gold);letter-spacing:4px;text-transform:uppercase;font:12px Arial,sans-serif}
+h1{font-size:clamp(42px,7vw,76px);max-width:720px;line-height:1.03;margin:18px 0}
+.hero p{color:var(--muted);font:17px/1.7 Arial,sans-serif;max-width:540px}
+.btn{display:inline-block;margin-top:18px;background:var(--gold);color:#100d08;text-decoration:none;padding:14px 22px;border-radius:3px;font:bold 14px Arial,sans-serif}
+section{padding:55px 8vw}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:24px}
+h2{font-size:32px;margin:0;color:var(--gold)} .section-head p{color:var(--muted);font:14px Arial,sans-serif}
+.books{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
+.book{background:var(--panel);border:1px solid var(--line);padding:20px;border-radius:5px}
+.cover{height:220px;background:linear-gradient(145deg,#342411,#100d09);border:1px solid #6f5528;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--gold);font-size:25px;padding:18px;margin-bottom:18px}
+.book h3{margin:0 0 8px;font-size:21px}.book p{color:var(--muted);font:14px/1.6 Arial,sans-serif}
+.tag{color:var(--gold);font:11px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase}
+.about{background:#11100d;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.about p{max-width:700px;color:var(--muted);font:16px/1.8 Arial,sans-serif}
+.contact{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px}
+footer{text-align:center;padding:25px;color:#80796d;border-top:1px solid var(--line);font:12px Arial,sans-serif}
+input{background:#171717;border:1px solid var(--line);padding:12px;color:white;border-radius:3px;width:min(100%,300px);font:14px Arial,sans-serif}
+@media(max-width:600px){nav a{margin-left:10px;font-size:12px}.hero{padding-top:58px}section{padding:42px 6vw}}
+</style>
+</head>
+<body>
+<header><div class="logo">kitap.</div><nav><a href="#books">Kitablar</a><a href="#about">Haqqımızda</a><a href="#contact">Əlaqə</a></nav></header>
+<main>
+<div class="hero"><div class="eyebrow">Sözlərin sehrli dünyası</div><h1>Hər kitab yeni bir <span style="color:#d6ad55">dünyadır.</span></h1><p>Oxu, kəşf et və xəyal gücünü genişləndir. Kitap — hekayələrin, fikirlərin və yeni macəraların ünvanı.</p><a class="btn" href="#books">Kitabları kəşf et</a></div>
+<section id="books"><div class="section-head"><div><div class="eyebrow">Seçilmiş əsərlər</div><h2>Kitab rəfi</h2></div><p>Oxumağa dəyər hekayələr</p></div>
+<div class="books">
+<article class="book"><div class="cover">QOXU<br>KİTABI</div><div class="tag">Qorxu • Roman</div><h3>Qoxu Kitabı</h3><p>Sirli hadisələr və qorxulu sirlər ilə dolu bir hekayə.</p></article>
+<article class="book"><div class="cover">YENİ<br>HEKAYƏ</div><div class="tag">Tezliklə</div><h3>Yeni kitab</h3><p>Yeni əsərlər və maraqlı hekayələr burada paylaşılacaq.</p></article>
+<article class="book"><div class="cover">SƏNİN<br>SEÇİMİN</div><div class="tag">Oxu guşəsi</div><h3>Oxu guşəsi</h3><p>Sevdiyin kitabları kəşf et və oxumağa başla.</p></article>
+</div></section>
+<section class="about" id="about"><div class="eyebrow">Kitap haqqında</div><h2>Kitablarla böyüyən dünya</h2><p>Kitap oxucular üçün hazırlanmış sadə və rahat kitab platformasıdır. Burada müəlliflər, əsərlər və yeni hekayələr haqqında məlumatlar paylaşılacaq.</p></section>
+<section class="contact" id="contact"><div><div class="eyebrow">Bizimlə əlaqə</div><h2>Bir mesaj göndər</h2><p style="color:#b7b0a2;font:14px Arial,sans-serif">Təklif və sualların üçün əlaqə saxla.</p></div><a class="btn" href="mailto:kitap@example.com?subject=Kitap%20sayti">E-poçt yaz</a></section>
+</main><footer>© 2026 kitap. Bütün hüquqlar qorunur.</footer>
+</body></html>
